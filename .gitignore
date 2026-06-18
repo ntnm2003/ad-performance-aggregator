@@ -1,0 +1,12 @@
+# Compiled binaries
+ad_aggregator
+ad_aggregator.exe
+ad-performance-aggregator
+
+# Large dataset files (do not commit)
+ad_data.csv
+
+# OS / IDE
+.DS_Store
+.idea/
+*.iml
